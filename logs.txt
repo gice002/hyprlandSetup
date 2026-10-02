@@ -1,2 +1,3 @@
-'/home/notsiri/.config/hypr' -> '/home/notsiri/dotfiles/.config/hypr'
-'/home/notsiri/.config/kitty' -> '/home/notsiri/dotfiles/.config/kitty'
+'/home/notsiri/.config/hypr' -> '/home/notsiri/.dotfiles/.config/hypr'
+'/home/notsiri/.config/kitty' -> '/home/notsiri/.dotfiles/.config/kitty'
+'/home/notsiri/.zshrc' -> '/home/notsiri/.dotfiles/.config/.zshrc'
