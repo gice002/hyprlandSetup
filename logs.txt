@@ -1,0 +1,2 @@
+'/home/notsiri/.config/hypr' -> '/home/notsiri/dotfiles/.config/hypr'
+'/home/notsiri/.config/kitty' -> '/home/notsiri/dotfiles/.config/kitty'
