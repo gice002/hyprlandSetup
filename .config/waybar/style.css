@@ -1,0 +1,148 @@
+* {
+  font-family: "Maple Mono NF CN", "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+window#waybar {
+  background-color: transparent;
+  color: #ffffff;
+
+}
+
+#cpu,
+#backlight,
+#memory,
+#network,
+#pulseaudio,
+#clock,
+#power-profiles-daemon,
+#battery,
+#language,
+#workspaces,
+#tray {
+  background: linear-gradient(to bottom, #1a1a1a 50%, #333333 100%);
+  border-radius: 50px;
+  margin: -4px 0px 4px 4px;
+  padding: 0 10px;
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+#workspaces {
+  background-color: #1a1a1a;
+  min-width: 120px;
+}
+
+#workspaces button {
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+  color: #ffffff;
+  background: linear-gradient(to top, #1a1a1a 50%, #333333 100%);
+  border-radius: 50px;
+  background-color: #000000;
+  border-radius: 50px;
+}
+
+#workspaces button:hover {
+  background-color: #45475a;
+  color: #ffffff;
+  border-radius: 50px;
+}
+#clock {
+    margin-left: -9px;
+    margin-right: 0px;
+}
+
+
+#cpu,
+#memory,
+#battery {
+  min-width: 50px;
+}
+
+#power-profiles-daemon {
+  padding: 0 14px;
+  min-width: 18px;
+}
+
+#power-profiles-daemon.power-saver {
+  font-size: 20px;
+  color: #a6e3a1;
+}
+
+#power-profiles-daemon.performance {
+  font-size: 18px;
+  color: #f38ba8;
+}
+
+#battery {
+  color: #a6e3a1;
+}
+#battery.warning:not(.charging) {
+  color: #fab387;
+}
+
+#battery.critical:not(.charging) {
+  color: #f38ba8;
+}
+
+#window {
+  color: #ffffff;
+  padding: 0 12px;
+}
+
+
+#cpu {
+  color: #f9e2af;
+}
+
+#memory {
+  color: #a6e3a1;
+}
+
+#network {
+  color: #89b4fa;
+}
+
+#pulseaudio.muted {
+  font-size: 20px;
+}
+
+#language {
+  color: #cdd6f4;
+}
+
+#backlight {
+  color: #f9e2af;
+}
+
+#custom-AyDen {
+    background-image: url('/home/notsiri/Pictures/Stickers/AyDen.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    min-width: 32px ;
+    min-height: 32px;
+    margin-left: 6px;
+    margin-right: 6px;
+}
+#custom-JaoJiew {
+    background-image: url('/home/notsiri/Pictures/Stickers/JaoJiew_compress.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    min-width: 32px ;
+    min-height: 32px;
+    margin-left: 6px;
+    margin-right: 6px;
+    font-size: 20px;
+}
+
+

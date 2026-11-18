@@ -19,8 +19,19 @@ export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools
 export CHROME_EXECUTABLE=/usr/bin/chromium
 export PATH=$HOME/Android/Sdk/platform-tools:$PATH
-source $HOME/bin/zshScripts/*
 
-export PROMPT='%d
-⏺ '
-RPROMPT='%F{8}⏱ %*%f ≽^•⩊•^≼'
+
+# Added by Antigravity CLI installer
+export PATH="/home/notsiri/.local/bin:$PATH"
+
+# Added by flyctl installer
+export FLYCTL_INSTALL="/home/notsiri/.fly"
+export PATH="$FLYCTL_INSTALL/bin:$PATH"
+
+PROMPT='%F{blue}%~%f %(?.%F{green}:%f.%F{red}:%f) '
+# alias
+#
+for file in $HOME/.dotfiles/.config/alias/*.zsh(N); do
+  source "$file"
+done
+

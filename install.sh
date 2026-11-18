@@ -28,7 +28,7 @@ echo "removing existed symlinks.."
 sleep 1 
 
 echo "creating symlinks to your configs.."
-ln -sfnvb ~/.dotfiles/.config/* ~/.config > logs.txt
+ln -sfnvb ~/.dotfiles/.config/* ~/.config/ > logs.txt
 ln -sfnvb ~/.dotfiles/.config/.zshrc* ~/.zshrc >> logs.txt
 sleep 1 
 

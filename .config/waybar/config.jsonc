@@ -1,0 +1,90 @@
+{
+    "layer": "top",
+    "position": "top",
+    "exclusive": true,
+    "passthrough": false,
+    "height": 35,
+    "fixed-center": true,
+
+    "modules-left": [
+        "cpu",
+        "memory",
+        "network",
+        "hyprland/workspaces"
+    ],
+
+    "modules-center": [
+        "custom/AyDen",
+        "clock",
+        "custom/JaoJiew"
+    ],
+
+    "modules-right": [
+        "battery",
+        "backlight",
+        "power-profiles-daemon",
+        "hyprland/language",
+        "pulseaudio",
+        "tray"
+    ],
+
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{icon}",
+        "persistent-workspaces": {
+            "*": 3 
+        },
+        "format-icons": {
+            "1": "I", "2": "II", "3": "III", "4": "IV", "5": "V",
+            "6": "VI", "7": "VII", "8": "VIII", "9": "IX", "10": "X",
+            "urgent": "", "default": ""
+        }
+    },
+
+    "cpu": { "format": " {usage}%", "interval": 5 },
+    "memory": { "format": " {}%", "interval": 5 },
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "Ethernet",
+        "format-disconnected": "Offline"
+    },
+    "pulseaudio": { "format": "  {volume}%", "format-muted": "󰝟" },
+    "clock": {
+        "timezone": "Asia/Bangkok", 
+        "format": "  {:%H:%M:<span color='#f5c2e7'>%S</span> | %a %d <span color='#f5c2e7'>%b</span>}",
+        "interval": 1
+    },
+    "tray": { "spacing": 8 },
+    "hyprland/language": {
+        "format": "{}",
+        "format-th": "  TH",
+        "format-en": "  US"
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "format-icons": { "default": " ", "performance": "󱐋", "power-saver": "☘︎" }
+    },
+
+    "battery": {
+        "states": { "good": 70, "warning": 30, "critical": 15 },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-icons": { "critical": "󰁺", "warning": "󰁼", "good": "󰂀", "default": "󰁹" }
+    },
+
+    "backlight": {
+        "format": "☀ {percent}%",
+        "interval": 2
+    },
+
+    "custom/AyDen": {
+        "format": " ",
+        "tooltip": false
+    },
+
+    "custom/JaoJiew": {
+        "format": " ",
+        "tooltip": false
+    }
+}
