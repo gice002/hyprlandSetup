@@ -28,10 +28,15 @@ export PATH="/home/notsiri/.local/bin:$PATH"
 export FLYCTL_INSTALL="/home/notsiri/.fly"
 export PATH="$FLYCTL_INSTALL/bin:$PATH"
 
-PROMPT='%F{blue}%~%f %(?.%F{green}:%f.%F{red}:%f) '
+PROMPT='%F{blue}%~%f %(?.%F{green}>%f.%F{red}:%f) '
 # alias
-#
 for file in $HOME/.dotfiles/.config/alias/*.zsh(N); do
   source "$file"
 done
 
+
+# opencode
+export PATH=/home/notsiri/.opencode/bin:$PATH
+
+# NPM global bin (added by Qwen Code installer)
+export PATH="$HOME/.npm-global/bin:$PATH"

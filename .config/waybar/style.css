@@ -2,12 +2,12 @@
   font-family: "Maple Mono NF CN", "JetBrainsMono Nerd Font", sans-serif;
   font-size: 14px;
   font-weight: bold;
+  margin-right: 3px;
 }
 
 window#waybar {
   background-color: transparent;
   color: #ffffff;
-
 }
 
 #cpu,
@@ -15,13 +15,17 @@ window#waybar {
 #memory,
 #network,
 #pulseaudio,
-#clock,
+#disk,
 #power-profiles-daemon,
 #battery,
 #language,
 #workspaces,
 #tray {
-  background: linear-gradient(to bottom, #1a1a1a 50%, #333333 100%);
+  margin: -4px 0px 8px 8px;
+  }
+
+#clock {
+  background: linear-gradient(to bottom, #1a1a1a 70%, #333333 100%);
   border-radius: 50px;
   margin: -4px 0px 4px 4px;
   padding: 0 10px;
@@ -58,7 +62,7 @@ window#waybar {
   border-radius: 50px;
 }
 #clock {
-    margin-left: -9px;
+    margin-left: -3px;
     margin-right: 0px;
 }
 
@@ -70,8 +74,8 @@ window#waybar {
 }
 
 #power-profiles-daemon {
-  padding: 0 14px;
-  min-width: 18px;
+  padding: 0 8px;
+  min-width: 4px;
 }
 
 #power-profiles-daemon.power-saver {

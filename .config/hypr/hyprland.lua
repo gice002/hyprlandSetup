@@ -78,7 +78,7 @@ hl.config({
         gaps_in  = 0,
         gaps_out = 0,
 
-        border_size = 3,
+        border_size = 0,
 
         col = {
             --active_border   = { colors = {"rgba(245, 194, 231, 1.0)"}, angle = 270 },
@@ -97,8 +97,8 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 0,
-        rounding_power = 1,
+        rounding       = 7,
+        rounding_power = 4,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
@@ -276,36 +276,6 @@ hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = false })
-
-
-local currentRatio = 1
-local ratios = { "1.0 exact", "0.67 exact", "0.5 exact", "0.33 exact" }
-
--- Resize using keybaords with adjustable and preset 
-
-local function cycleDwindleRatio()
-	currentRatio = currentRatio + 1
-	if currentRatio > #ratios then
-		currentRatio = 1
-	end
-
-	hl.dispatch(hl.dsp.layout("splitratio " .. ratios[currentRatio]))
-end
-
-hl.bind(mainMod .. " + R" , cycleDwindleRatio)
-
-
-local function cycleDwindleRatioBackwards()
-	currentRatio = currentRatio - 1
-	if currentRatio < #ratios then
-		currentRatio = 1
-	end
-
-	hl.dispatch(hl.dsp.layout("splitratio " .. ratios[currentRatio]))
-end
-
-hl.bind(mainMod .. " + SHIFT + R" , cycleDwindleRatioBackwards)
-
 
 hl.bind(mainMod .. " + CTRL + H", hl.dsp.window.resize({ x = -30, y = 0, relative = true }), { ["repeat"] = true })
 hl.bind(mainMod .. " + CTRL + L", hl.dsp.window.resize({ x = 30, y = 0, relative = true }), { ["repeat"] = true })
